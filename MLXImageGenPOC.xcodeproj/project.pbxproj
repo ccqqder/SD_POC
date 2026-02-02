@@ -1,0 +1,473 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* MLXImageGenPOCApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* MLXImageGenPOCApp.swift */; };
+		A10000020000000000000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000002 /* AppState.swift */; };
+		A10000030000000000000003 /* GenerationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000030000000000000003 /* GenerationSettings.swift */; };
+		A10000040000000000000004 /* ModelManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000040000000000000004 /* ModelManager.swift */; };
+		A10000050000000000000005 /* GenerationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000050000000000000005 /* GenerationViewModel.swift */; };
+		A10000060000000000000006 /* ModelSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000060000000000000006 /* ModelSetupView.swift */; };
+		A10000070000000000000007 /* CanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000070000000000000007 /* CanvasView.swift */; };
+		A10000080000000000000008 /* PromptInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000080000000000000008 /* PromptInputView.swift */; };
+		A10000090000000000000009 /* ParameterControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000090000000000000009 /* ParameterControlsView.swift */; };
+		A10000100000000000000010 /* ResultOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000100000000000000010 /* ResultOverlayView.swift */; };
+		A10000110000000000000011 /* ImageGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000110000000000000011 /* ImageGenerator.swift */; };
+		A10000120000000000000012 /* PhotoLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000120000000000000012 /* PhotoLibraryService.swift */; };
+		A10000130000000000000013 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000130000000000000013 /* Extensions.swift */; };
+		A10000140000000000000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000140000000000000014 /* Assets.xcassets */; };
+		A10000160000000000000016 /* StableDiffusion in Frameworks */ = {isa = PBXBuildFile; productRef = A50000010000000000000001 /* StableDiffusion */; };
+		A10000180000000000000018 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000180000000000000018 /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000001 /* MLXImageGenPOCApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MLXImageGenPOCApp.swift; sourceTree = "<group>"; };
+		A20000020000000000000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A20000030000000000000003 /* GenerationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettings.swift; sourceTree = "<group>"; };
+		A20000040000000000000004 /* ModelManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelManager.swift; sourceTree = "<group>"; };
+		A20000050000000000000005 /* GenerationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationViewModel.swift; sourceTree = "<group>"; };
+		A20000060000000000000006 /* ModelSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSetupView.swift; sourceTree = "<group>"; };
+		A20000070000000000000007 /* CanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasView.swift; sourceTree = "<group>"; };
+		A20000080000000000000008 /* PromptInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptInputView.swift; sourceTree = "<group>"; };
+		A20000090000000000000009 /* ParameterControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParameterControlsView.swift; sourceTree = "<group>"; };
+		A20000100000000000000010 /* ResultOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultOverlayView.swift; sourceTree = "<group>"; };
+		A20000110000000000000011 /* ImageGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageGenerator.swift; sourceTree = "<group>"; };
+		A20000120000000000000012 /* PhotoLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibraryService.swift; sourceTree = "<group>"; };
+		A20000130000000000000013 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		A20000140000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000150000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000170000000000000017 /* MLXImageGenPOC.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MLXImageGenPOC.entitlements; sourceTree = "<group>"; };
+		A20000180000000000000018 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A30000010000000000000001 /* MLXImageGenPOC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MLXImageGenPOC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000160000000000000016 /* StableDiffusion in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A60000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A60000020000000000000002 /* MLXImageGenPOC */,
+				A60000090000000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A60000020000000000000002 /* MLXImageGenPOC */ = {
+			isa = PBXGroup;
+			children = (
+				A60000030000000000000003 /* App */,
+				A60000040000000000000004 /* Models */,
+				A60000050000000000000005 /* ViewModels */,
+				A60000060000000000000006 /* Views */,
+				A60000070000000000000007 /* Services */,
+				A60000080000000000000008 /* Utilities */,
+				A600000A0000000000000010 /* Resources */,
+				A20000170000000000000017 /* MLXImageGenPOC.entitlements */,
+			);
+			path = MLXImageGenPOC;
+			sourceTree = "<group>";
+		};
+		A60000030000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* MLXImageGenPOCApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A60000040000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000020000000000000002 /* AppState.swift */,
+				A20000030000000000000003 /* GenerationSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A60000050000000000000005 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A20000040000000000000004 /* ModelManager.swift */,
+				A20000050000000000000005 /* GenerationViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A60000060000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000060000000000000006 /* ModelSetupView.swift */,
+				A20000070000000000000007 /* CanvasView.swift */,
+				A20000080000000000000008 /* PromptInputView.swift */,
+				A20000090000000000000009 /* ParameterControlsView.swift */,
+				A20000100000000000000010 /* ResultOverlayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A60000070000000000000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A20000110000000000000011 /* ImageGenerator.swift */,
+				A20000120000000000000012 /* PhotoLibraryService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A60000080000000000000008 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A20000130000000000000013 /* Extensions.swift */,
+				A20000180000000000000018 /* Theme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A60000090000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000010000000000000001 /* MLXImageGenPOC.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A600000A0000000000000010 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000140000000000000014 /* Assets.xcassets */,
+				A20000150000000000000015 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A70000010000000000000001 /* MLXImageGenPOC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000030000000000000003 /* Build configuration list for PBXNativeTarget "MLXImageGenPOC" */;
+			buildPhases = (
+				A80000010000000000000001 /* Sources */,
+				A40000010000000000000001 /* Frameworks */,
+				A80000020000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MLXImageGenPOC;
+			packageProductDependencies = (
+				A50000010000000000000001 /* StableDiffusion */,
+			);
+			productName = MLXImageGenPOC;
+			productReference = A30000010000000000000001 /* MLXImageGenPOC.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					A70000010000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = A90000010000000000000001 /* Build configuration list for PBXProject "MLXImageGenPOC" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A60000010000000000000001;
+			packageReferences = (
+				AB0000010000000000000001 /* XCLocalSwiftPackageReference "LocalPackages/mlx-swift-examples" */,
+			);
+			productRefGroup = A60000090000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A70000010000000000000001 /* MLXImageGenPOC */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A80000020000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000140000000000000014 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A80000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* MLXImageGenPOCApp.swift in Sources */,
+				A10000020000000000000002 /* AppState.swift in Sources */,
+				A10000030000000000000003 /* GenerationSettings.swift in Sources */,
+				A10000040000000000000004 /* ModelManager.swift in Sources */,
+				A10000050000000000000005 /* GenerationViewModel.swift in Sources */,
+				A10000060000000000000006 /* ModelSetupView.swift in Sources */,
+				A10000070000000000000007 /* CanvasView.swift in Sources */,
+				A10000080000000000000008 /* PromptInputView.swift in Sources */,
+				A10000090000000000000009 /* ParameterControlsView.swift in Sources */,
+				A10000100000000000000010 /* ResultOverlayView.swift in Sources */,
+				A10000110000000000000011 /* ImageGenerator.swift in Sources */,
+				A10000120000000000000012 /* PhotoLibraryService.swift in Sources */,
+				A10000130000000000000013 /* Extensions.swift in Sources */,
+				A10000180000000000000018 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MLXImageGenPOC/MLXImageGenPOC.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TB3Q63BDK4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MLXImageGenPOC/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "MLX Image Gen";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "MLX Image Gen needs access to save generated images to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qqder339.mlximagegen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MLXImageGenPOC/MLXImageGenPOC.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TB3Q63BDK4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MLXImageGenPOC/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "MLX Image Gen";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "MLX Image Gen needs access to save generated images to your photo library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qqder339.mlximagegen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000010000000000000001 /* Build configuration list for PBXProject "MLXImageGenPOC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000010000000000000001 /* Debug */,
+				AA0000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000030000000000000003 /* Build configuration list for PBXNativeTarget "MLXImageGenPOC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000030000000000000003 /* Debug */,
+				AA0000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AB0000010000000000000001 /* XCLocalSwiftPackageReference "LocalPackages/mlx-swift-examples" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "LocalPackages/mlx-swift-examples";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A50000010000000000000001 /* StableDiffusion */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StableDiffusion;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A00000010000000000000001 /* Project object */;
+}

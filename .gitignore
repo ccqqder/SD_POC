@@ -1,0 +1,26 @@
+# Xcode
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+
+# SPM
+.build/
+.swiftpm/
+
+# Local packages (cloned dependency - regenerable)
+LocalPackages/
+
+# SPM resolved file (auto-generated)
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
